@@ -84,9 +84,11 @@ Working on enterprise mobile solutions involving Android, Kotlin Multiplatform, 
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mayank-AMR&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mayank-AMR&theme=github_dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mayank-AMR&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mayank-AMR&theme=github_dark)
+
+> **Note on Contribution Activity:** My primary production commits from 2021–2025 (4+ years at Vitto) reside in private enterprise **GitLab** repositories, and recent enterprise work resides in private repositories.
 
 ---
 
@@ -97,6 +99,7 @@ I'm interested in opportunities involving Android engineering, Kotlin Multiplatf
 - **LinkedIn:** [Mayank-AMR](https://www.linkedin.com/in/mayank-amr/)
 - **Email:** [mayank.amr@gmail.com]
 - **GitHub:** [Mayank-AMR](https://github.com/Mayank-AMR)
+- **GitLab (2021–2025 Enterprise Activity):** [Mayank-AMR](https://gitlab.com/Mayank-AMR)
 
 ---
 
